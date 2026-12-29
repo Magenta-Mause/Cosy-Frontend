@@ -164,7 +164,6 @@ All scripts are defined in `package.json` and run with Bun:
 | `bun run lint:fix:unsafe` | Apply Biome fixes including unsafe ones |
 | `bun run test` | Run the test suite once with Vitest |
 | `bun run test:watch` | Run Vitest in watch mode |
-| `bun run tsr:gen` | Regenerate the TanStack Router route tree |
 | `bun run gen:api` | Fetch the backend OpenAPI spec and regenerate the API client (see below) |
 
 ### Development workflow

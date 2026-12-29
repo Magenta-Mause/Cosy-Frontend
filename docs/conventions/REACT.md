@@ -322,5 +322,5 @@ unwraps the response envelope.
 ## Code Generation (Routes)
 
 `src/routeTree.gen.ts` is generated from the files in `src/routes/`. It regenerates
-automatically while the dev server runs, or on demand with `bun tsr:gen`. Never edit it
+automatically while the dev server runs and on `bun run build`. Never edit it
 by hand.
