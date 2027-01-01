@@ -22,7 +22,6 @@
   --color-outline: var(--outline);
   --color-shadow: var(--shadow);
   --color-alarm: var(--alarm);
-  --color-accent: var(--accent);
   --color-border: var(--color-foreground);
 
   --color-popover: var(--secondary-background);

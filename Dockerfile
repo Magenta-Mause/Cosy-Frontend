@@ -33,7 +33,11 @@ RUN bun run build
 # =========================================================
 # Stage 3: Release Image (Nginx)
 # =========================================================
-FROM nginx:alpine AS release
+# slim: no image/XSLT/GeoIP modules, so none of their libraries (e.g. libxml2) to patch.
+FROM nginx:alpine-slim AS release
+
+# Alpine publishes fixes faster than the base image is rebuilt.
+RUN apk upgrade --no-cache
 
 # Remove default nginx static assets
 RUN rm -rf /usr/share/nginx/html/*
